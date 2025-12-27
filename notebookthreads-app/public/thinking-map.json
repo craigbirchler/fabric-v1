@@ -1,0 +1,614 @@
+{
+  "meta": {
+    "schemaVersion": "0.1",
+    "updatedAt": "2025-12-27",
+    "timezone": "America/Indiana/Indianapolis",
+    "owner": "Craig Birchler",
+    "notes": [
+      "Canonical source of truth for v0: this JSON file.",
+      "IDs are stable; do not recycle IDs. Prefer append-only edits to events."
+    ]
+  },
+  "nodes": [
+    {
+      "id": "FA-01",
+      "type": "focus_area",
+      "title": "Personal Behavior Patterns",
+      "status": "active",
+      "tags": [
+        "behavior",
+        "handwriting",
+        "cycles",
+        "carry-forward",
+        "inputs"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "What repeats",
+          "items": [
+            "Works in cycles: handwritten planning every ~2\u20134 weeks; reflect; iterate",
+            "Prefers work-as-flow over work-as-checklist",
+            "Uses diagrams to think (infinite canvas, workflows, time-based views)",
+            "Wants tools that keep the existing behavior (handwriting) while adding leverage"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Tool implications",
+          "items": [
+            "Must ingest imperfect inputs (photos of notebook pages, partial context, evolving terms)",
+            "Carry-forward (\u2795) is a first-class signal, not a workaround",
+            "Early correction/validation prevents compounding errors"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Success signals",
+          "items": [
+            "Surfaces meaningful tracks of work over time",
+            "Reduces re-reading and re-explaining by preserving context",
+            "Supports forward-looking prompts without hijacking the workflow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-02",
+      "type": "focus_area",
+      "title": "Mental Models",
+      "status": "active",
+      "tags": [
+        "threads",
+        "movement",
+        "focus",
+        "validation",
+        "ontology"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Core models",
+          "items": [
+            "Threads are the lowest unit of movement/progress (threads do not nest)",
+            "Projects are containers; projects can nest; threads live under projects",
+            "Focus is weaving: selecting active threads across the project tree to prepare the loom",
+            "Movement > State: progress is captured as movement events, not static statuses"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Validation as a recurring necessity",
+          "items": [
+            "Critical moment 1: immediately after ingestion (names, acronyms, parsing)",
+            "Critical moment 2: when deciding link-to-existing-thread vs create-new-thread",
+            "Errors at moment 1 compound errors at moment 2; merging is a partial remedy",
+            "Alternative to merging: unify via added context without forcing merge"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Design stance",
+          "items": [
+            "Preserve ambiguity early; collapse late",
+            "Support soft links (subjective) and hard dependencies (objective)",
+            "Make trust visible: strength, basis, rationale, validation metadata"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-03",
+      "type": "focus_area",
+      "title": "Goals and Drivers",
+      "status": "active",
+      "tags": [
+        "intent",
+        "continuity",
+        "attention",
+        "memory",
+        "loom"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Generalized intention",
+          "items": [
+            "Create continuity across time without forcing rigid structure",
+            "Turn personal work into a navigable memory system (moments, threads, decisions, artifacts)",
+            "Make attention visible (what\u2019s pulling focus, what\u2019s fading, what\u2019s recurring)"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "What good looks like",
+          "items": [
+            "Lower overhead to re-enter an effort after time away",
+            "System reflects Craig\u2019s thinking rather than replacing it",
+            "Mirror (what happened) + Loom (what to weave next)"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Anti-goals",
+          "items": [
+            "Not a generic task manager",
+            "Not a brittle 'single truth' that breaks as thinking shifts",
+            "Not product-direction docs disguised as grounding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-04",
+      "type": "focus_area",
+      "title": "Constraints and Frictions",
+      "status": "dormant",
+      "tags": [
+        "enterprise",
+        "narrative",
+        "strategy-shifts",
+        "communication"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Historical constraint pattern",
+          "items": [
+            "Misunderstood business goals can invalidate narratives late",
+            "Work is judged by executive-ready storytelling, not just correctness",
+            "Systems need to support 'narrative overhaul' when strategy shifts"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "What carried forward",
+          "items": [
+            "Bias toward clear models + communication artifacts (PRDs, decks, diagrams)",
+            "Progressive reveal: exec summary first, detail on demand",
+            "Preference for auditable truth over purely rhetorical truth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-05",
+      "type": "focus_area",
+      "title": "Technology Frameworks",
+      "status": "active",
+      "tags": [
+        "vibe-coding",
+        "cursor",
+        "ai-studio",
+        "browser-app",
+        "relational-model"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Building style",
+          "items": [
+            "Vibe coding to reach interactive prototypes quickly (Cursor, AI Studio)",
+            "Prototype-first, then refine; avoid over-specifying too early",
+            "Prefer portable structured outputs (md/json/csv) over PDFs"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Technical leanings",
+          "items": [
+            "Browser-based infinite canvas as primary interaction substrate",
+            "Relational model underneath (projects/threads/assets/moments/movement logs)",
+            "Tool-assisted extraction from messy inputs (handwriting \u2192 structured objects)"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Non-negotiables",
+          "items": [
+            "User must be able to correct the system",
+            "Confidence and provenance must be representable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-06",
+      "type": "focus_area",
+      "title": "Interface Thinking",
+      "status": "active",
+      "tags": [
+        "infinite-canvas",
+        "moment-view",
+        "progressive-reveal",
+        "tooltips",
+        "validation-ui"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Interaction tendencies",
+          "items": [
+            "Infinite canvas for exploration + sensemaking",
+            "Thread click from a Moment view opens a structured detail page/modal",
+            "Project click in a Project-Moment view explores child projects recursively"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "UI preferences",
+          "items": [
+            "Clean connection lines in workflow diagrams",
+            "Tooltip-style previews via asset summaries",
+            "Progressive reveal: show what matters, then allow drill-down"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Critical UX requirement",
+          "items": [
+            "Validation must be easy: confirm/reject/adjust AI suggestions (links, lineage, movement events)",
+            "Validate at the right moments to prevent compounding errors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-07",
+      "type": "focus_area",
+      "title": "Visualization Approaches",
+      "status": "active",
+      "tags": [
+        "river",
+        "streamgraph",
+        "timeline",
+        "nodes",
+        "multi-view"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Repeating motifs",
+          "items": [
+            "River flow / theme-river style attention history",
+            "Streamgraph-like views for shifts in attention and intensity",
+            "Multiple representations of the same underlying objects (nodes, timelines, lists)"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Why visualization matters",
+          "items": [
+            "Primary reasoning surface, not decoration",
+            "Helps notice drift/recurrence/neglect",
+            "Enables zoom levels from life summary \u2192 moment detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FA-08",
+      "type": "focus_area",
+      "title": "Agentic Systems",
+      "status": "active",
+      "tags": [
+        "agents",
+        "automation",
+        "trust",
+        "provenance",
+        "review"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "The attraction",
+          "items": [
+            "Triage and suggestion at scale",
+            "Surface patterns across time",
+            "Automate coordination steps"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "The constraint",
+          "items": [
+            "Confident wrongness compounds quickly",
+            "Small ingestion errors can become structural errors"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Design stance",
+          "items": [
+            "Agents suggest; user validates",
+            "Store rationale + provenance",
+            "Typed relationships with trust scoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ART-01",
+      "type": "artifact",
+      "title": "Handwritten Notebook Format",
+      "status": "active",
+      "tags": [
+        "input-format",
+        "notation",
+        "canonical-behavior"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Page conventions",
+          "items": [
+            "Date in upper right corner",
+            "A 'page' includes both sides of an open notebook",
+            "Writing begins on right page; may continue to left",
+            "Left page used for overflow or deeper analysis"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Marking conventions",
+          "items": [
+            "Notes: small circles (\u2022); indentation implies hierarchy/association",
+            "To-dos: squares; \u2713 completed; \u2717 intentionally not done; \u2795 carried forward"
+          ]
+        },
+        {
+          "kind": "section",
+          "title": "Why it matters",
+          "body": "This is the behavioral substrate the system must respect: the tool adapts to the notebook\u2014not the other way around."
+        }
+      ]
+    },
+    {
+      "id": "ART-02",
+      "type": "artifact",
+      "title": "NotebookThreads Prototype Snapshot",
+      "status": "historical",
+      "tags": [
+        "prototype",
+        "snapshot",
+        "evidence"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Stable contributions",
+          "items": [
+            "Infinite-canvas substrate for reasoning",
+            "Need for structured objects derived from messy inputs",
+            "Focus model as weaving threads across a project hierarchy"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "Known limitations",
+          "items": [
+            "Any single UI frame becomes outdated as thinking evolves",
+            "Product-level decisions can distract from deeper intention substrate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ART-03",
+      "type": "artifact",
+      "title": "Google AI Studio App Snapshot",
+      "status": "historical",
+      "tags": [
+        "ai-studio",
+        "prompting",
+        "interaction-prototype"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Why it matters",
+          "items": [
+            "Comfort with fast iteration and prompt-as-prototype",
+            "Expands the tool surface beyond a single coded app",
+            "Reinforces need for generalized grounding, not product docs"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "title": "What to preserve",
+          "items": [
+            "Interaction patterns that felt natural",
+            "Prompt structures that reliably extracted meaning",
+            "Validation/triage patterns that reduced wrong turns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUT-01",
+      "type": "outcome",
+      "title": "What stuck",
+      "status": "active",
+      "tags": [
+        "outcomes",
+        "durable"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Durable across artifacts",
+          "items": [
+            "Threads as smallest unit of progress/movement",
+            "Focus as weaving across contexts",
+            "Validation as core UX, not cleanup",
+            "Multiple visualizations of the same truth",
+            "Transparency and provenance in AI outputs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUT-02",
+      "type": "outcome",
+      "title": "What changed",
+      "status": "active",
+      "tags": [
+        "drift",
+        "evolution"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Drift observed",
+          "items": [
+            "Artifact-centric \u2192 movement-centric framing",
+            "More explicit relationship typing + trust (strength, basis, rationale, validation metadata)",
+            "Stronger preference for generalized intention grounding over product-direction docs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUT-03",
+      "type": "outcome",
+      "title": "What was abandoned or treated cautiously",
+      "status": "active",
+      "tags": [
+        "caution",
+        "anti-patterns"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "Caution list",
+          "items": [
+            "Treating one prototype as definitive representation",
+            "Over-indexing on rigid hierarchy too early",
+            "Assuming AI can auto-link reliably without validation layer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q-01",
+      "type": "question_set",
+      "title": "Open Questions",
+      "status": "active",
+      "tags": [
+        "open-questions",
+        "tensions"
+      ],
+      "content": [
+        {
+          "kind": "bullets",
+          "title": "High-value unresolved",
+          "items": [
+            "What minimum structure prevents chaos without killing emergence?",
+            "How can validation be fast and meaningful enough to prevent compounding errors?",
+            "When is a 'new thread' actually a phase shift in an existing thread?",
+            "How to support unify-via-context without forcing merges?",
+            "When should the system default to river vs timeline vs node canvas vs list?",
+            "What\u2019s the simplest trust model users will actually maintain?",
+            "How to show uncertainty without making the system feel weak?"
+          ]
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-001",
+      "from": "FA-02",
+      "rel": "evidenced_by",
+      "to": "ART-01"
+    },
+    {
+      "id": "E-002",
+      "from": "FA-06",
+      "rel": "evidenced_by",
+      "to": "ART-01"
+    },
+    {
+      "id": "E-003",
+      "from": "FA-02",
+      "rel": "informs",
+      "to": "FA-06"
+    },
+    {
+      "id": "E-004",
+      "from": "FA-07",
+      "rel": "visualizes",
+      "to": "FA-01"
+    },
+    {
+      "id": "E-005",
+      "from": "FA-08",
+      "rel": "constrained_by",
+      "to": "FA-02"
+    },
+    {
+      "id": "E-006",
+      "from": "OUT-02",
+      "rel": "references",
+      "to": "FA-02"
+    },
+    {
+      "id": "E-007",
+      "from": "OUT-02",
+      "rel": "references",
+      "to": "FA-06"
+    },
+    {
+      "id": "E-008",
+      "from": "Q-01",
+      "rel": "about",
+      "to": "FA-02"
+    },
+    {
+      "id": "E-009",
+      "from": "Q-01",
+      "rel": "about",
+      "to": "FA-06"
+    },
+    {
+      "id": "E-010",
+      "from": "Q-01",
+      "rel": "about",
+      "to": "FA-07"
+    },
+    {
+      "id": "E-011",
+      "from": "FA-05",
+      "rel": "uses",
+      "to": "ART-03"
+    },
+    {
+      "id": "E-012",
+      "from": "FA-05",
+      "rel": "supports",
+      "to": "ART-02"
+    }
+  ],
+  "events": [
+    {
+      "id": "EV-001",
+      "timestamp": "2025-12-27T23:00:00-05:00",
+      "type": "revision",
+      "summary": "Deep Internal Research v0: established intention-focused thinking map as canonical JSON grounding.",
+      "affects": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-05",
+        "FA-06",
+        "FA-07",
+        "FA-08",
+        "ART-01",
+        "OUT-01",
+        "OUT-02",
+        "OUT-03",
+        "Q-01"
+      ]
+    }
+  ]
+}
